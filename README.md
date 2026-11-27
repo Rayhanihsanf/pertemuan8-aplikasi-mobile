@@ -1,17 +1,15 @@
-# latihan_firebase
+# Flutter Latihan Firebase
 
-A new Flutter project.
+**NOTIFIKASI!!**
 
-## Getting Started
+<img width="768" height="1600" alt="WhatsApp Image 2026-11-28 at 01 29 03" src="https://github.com/user-attachments/assets/5d99460b-7b77-4055-8aaa-8751e0208035" />
 
-This project is a starting point for a Flutter application.
+<img width="450" height="1279" alt="WhatsApp Image 2026-11-28 at 01 29 03 (1)" src="https://github.com/user-attachments/assets/1a8232f2-d839-4a5a-97ff-4ad99839a805" />
 
-A few resources to get you started if this is your first Flutter project:
+<img width="768" height="1600" alt="WhatsApp Image 2026-11-28 at 01 45 09" src="https://github.com/user-attachments/assets/57f503ff-d0fd-4e78-9800-ab1af1825a05" />
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+<img width="768" height="1600" alt="WhatsApp Image 2026-11-28 at 01 29 03 (2)" src="https://github.com/user-attachments/assets/c9e458bc-df27-4367-8e6c-76cf96d8c8b1" />
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+
+
